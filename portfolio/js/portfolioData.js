@@ -24,7 +24,13 @@ window.VERCEL_BLOB_VIDEOS = {
   "BTS_5": "",
   "BTS_6": "",
   "BTS_7": "",
-  "WEDDING_FILM": ""
+  "WEDDING_FILM": "",
+  "WEDDING_REEL_1": "",
+  "WEDDING_REEL_2": "",
+  "WEDDING_REEL_3": "",
+  "WEDDING_REEL_4": "",
+  "WEDDING_REEL_5": "",
+  "WEDDING_REEL_6": ""
 };
 
 function getBlobUrl(key, localFallback) {
@@ -242,6 +248,74 @@ window.PORTFOLIO_DATA = {
       category: "Commercials",
       aspectRatio: "16:9",
       videoUrl: getBlobUrl("WEDDING_FILM", "BRAND%20SHOOT/wedding.mp4"),
+      thumbnailUrl: "",
+      description: "",
+      tools: [],
+      client: ""
+    },
+
+    // ─── WEDDING REELS ───
+    {
+      id: "proj-wr-1",
+      title: "Wedding Reel 1",
+      category: "Reels & Shorts",
+      aspectRatio: "16:9",
+      videoUrl: getBlobUrl("WEDDING_REEL_1", "BRAND%20SHOOT/wedding_reel_1.mp4"),
+      thumbnailUrl: "",
+      description: "",
+      tools: [],
+      client: ""
+    },
+    {
+      id: "proj-wr-2",
+      title: "Wedding Reel 2",
+      category: "Reels & Shorts",
+      aspectRatio: "16:9",
+      videoUrl: getBlobUrl("WEDDING_REEL_2", "BRAND%20SHOOT/wedding_reel_2.mp4"),
+      thumbnailUrl: "",
+      description: "",
+      tools: [],
+      client: ""
+    },
+    {
+      id: "proj-wr-3",
+      title: "Wedding Reel 3",
+      category: "Reels & Shorts",
+      aspectRatio: "16:9",
+      videoUrl: getBlobUrl("WEDDING_REEL_3", "BRAND%20SHOOT/wedding_reel_3.mp4"),
+      thumbnailUrl: "",
+      description: "",
+      tools: [],
+      client: ""
+    },
+    {
+      id: "proj-wr-4",
+      title: "Wedding Reel 4",
+      category: "Reels & Shorts",
+      aspectRatio: "16:9",
+      videoUrl: getBlobUrl("WEDDING_REEL_4", "BRAND%20SHOOT/wedding_reel_4.mp4"),
+      thumbnailUrl: "",
+      description: "",
+      tools: [],
+      client: ""
+    },
+    {
+      id: "proj-wr-5",
+      title: "Wedding Reel 5",
+      category: "Reels & Shorts",
+      aspectRatio: "16:9",
+      videoUrl: getBlobUrl("WEDDING_REEL_5", "BRAND%20SHOOT/wedding_reel_5.mp4"),
+      thumbnailUrl: "",
+      description: "",
+      tools: [],
+      client: ""
+    },
+    {
+      id: "proj-wr-6",
+      title: "Wedding Reel 6",
+      category: "Reels & Shorts",
+      aspectRatio: "16:9",
+      videoUrl: getBlobUrl("WEDDING_REEL_6", "BRAND%20SHOOT/wedding_reel_6.mp4"),
       thumbnailUrl: "",
       description: "",
       tools: [],
